@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_cocoo_cartoon_OPENONLY",
+  "description": "Historical default open-gate transfer / cocoo_cartoon",
+  "dataset": "cocoo_cartoon",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}

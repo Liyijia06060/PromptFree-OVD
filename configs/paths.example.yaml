@@ -1,0 +1,67 @@
+# The bundled generic lexicon resolves from the repository/installed resource root.
+# Other resource paths and custom lexicon overrides are relative to the working directory.
+{
+  "weights": {
+    "yolov10n": "weights/yolov10n.pt",
+    "yolov10s": "weights/yolov10s.pt",
+    "yolov8n": "weights/yolov8n.pt"
+  },
+  "clip_checkpoint": "weights/ViT-L-14-336px.pt",
+  "ultralytics_root": "",
+  "lexicons": {
+    "default": "assets/lexicons/default",
+    "lvis": "assets/lexicons/lvis",
+    "coco80": "assets/lexicons/coco80"
+  },
+  "datasets": {
+    "coco": {
+      "images": "data/coco/images",
+      "annotations": "data/coco/annotations.json"
+    },
+    "coco50": {
+      "images": "data/coco50/images",
+      "annotations": "data/coco50/annotations.json"
+    },
+    "lvis": {
+      "images": "data/lvis/images",
+      "annotations": "data/lvis/annotations.json"
+    },
+    "voc2012": {
+      "images": "data/voc2012/images",
+      "annotations": "data/voc2012/annotations.json"
+    },
+    "kitti": {
+      "images": "data/kitti/images",
+      "annotations": "data/kitti/annotations.json"
+    },
+    "cococ": {
+      "images": "data/cococ/images",
+      "annotations": "data/cococ/annotations.json"
+    },
+    "cocoo_cartoon": {
+      "images": "data/cocoo_cartoon/images",
+      "annotations": "data/cocoo_cartoon/annotations.json"
+    },
+    "cocoo_handmake": {
+      "images": "data/cocoo_handmake/images",
+      "annotations": "data/cocoo_handmake/annotations.json"
+    },
+    "cocoo_painting": {
+      "images": "data/cocoo_painting/images",
+      "annotations": "data/cocoo_painting/annotations.json"
+    },
+    "cocoo_sketch": {
+      "images": "data/cocoo_sketch/images",
+      "annotations": "data/cocoo_sketch/annotations.json"
+    },
+    "cocoo_tattoo": {
+      "images": "data/cocoo_tattoo/images",
+      "annotations": "data/cocoo_tattoo/annotations.json"
+    },
+    "cocoo_weather": {
+      "images": "data/cocoo_weather/images",
+      "annotations": "data/cocoo_weather/annotations.json"
+    }
+  },
+  "outputs": "outputs"
+}

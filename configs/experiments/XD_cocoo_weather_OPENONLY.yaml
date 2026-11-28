@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_cocoo_weather_OPENONLY",
+  "description": "Historical default open-gate transfer / cocoo_weather",
+  "dataset": "cocoo_weather",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}

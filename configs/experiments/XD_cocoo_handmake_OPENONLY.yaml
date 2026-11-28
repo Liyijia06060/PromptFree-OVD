@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_cocoo_handmake_OPENONLY",
+  "description": "Historical default open-gate transfer / cocoo_handmake",
+  "dataset": "cocoo_handmake",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}

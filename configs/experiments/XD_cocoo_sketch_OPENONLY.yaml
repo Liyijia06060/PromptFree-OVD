@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_cocoo_sketch_OPENONLY",
+  "description": "Historical default open-gate transfer / cocoo_sketch",
+  "dataset": "cocoo_sketch",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}

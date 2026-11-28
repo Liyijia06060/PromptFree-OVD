@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_cocoo_tattoo_OPENONLY",
+  "description": "Historical default open-gate transfer / cocoo_tattoo",
+  "dataset": "cocoo_tattoo",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}

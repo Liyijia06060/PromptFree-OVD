@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_coco50_OPENONLY",
+  "description": "Historical default open-gate transfer / coco50",
+  "dataset": "coco50",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "cococ",
+  "evaluator": "coco",
+  "description": "COCO-C common corruptions, external data required"
+}

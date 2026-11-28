@@ -1,0 +1,7 @@
+{
+  "extends": "C1.yaml",
+  "id": "XD_cococ_C1",
+  "description": "Common-corruption benchmark; requires prepared COCO-C images",
+  "dataset": "cococ",
+  "evidence": "Paper only; no historical command or local corruption generator found"
+}

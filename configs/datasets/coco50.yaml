@@ -1,0 +1,5 @@
+{
+  "name": "coco50",
+  "evaluator": "coco",
+  "description": "50-image subset (generate from full annotations)"
+}

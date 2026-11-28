@@ -1,0 +1,12 @@
+{
+  "extends": "C1.yaml",
+  "id": "A3",
+  "description": "{'gate_mode': 'margin80'}; score_mode affects gate score only",
+  "evidence": {
+    "kind": "historical_command",
+    "paragraph": 785
+  },
+  "inference": {
+    "gate_mode": "margin80"
+  }
+}

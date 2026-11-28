@@ -1,0 +1,12 @@
+{
+  "extends": "C1.yaml",
+  "id": "A11a",
+  "description": "{'score_mode': 'clip'}; score_mode affects gate score only",
+  "evidence": {
+    "kind": "historical_command",
+    "paragraph": 967
+  },
+  "inference": {
+    "score_mode": "clip"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "cocoo_cartoon",
+  "evaluator": "coco",
+  "description": "COCO-O domain cartoon"
+}

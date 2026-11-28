@@ -1,0 +1,12 @@
+{
+  "extends": "C1.yaml",
+  "id": "A6",
+  "description": "{'yolo_cls_weight': 0.05}; score_mode affects gate score only",
+  "evidence": {
+    "kind": "historical_command",
+    "paragraph": 863
+  },
+  "inference": {
+    "yolo_cls_weight": 0.05
+  }
+}

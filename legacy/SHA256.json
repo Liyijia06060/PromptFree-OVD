@@ -1,0 +1,22 @@
+{
+  "yuan10.py": {
+    "sha256": "37866a5893f7b2ff471d6b10674f899ad200f38cfe8590d3ef09824d83fa0f2c",
+    "bytes": 57888
+  },
+  "align_open_words_to_coco80.py": {
+    "sha256": "aeb0842f85208c7dc59dfe30dc696ad2f18b655a17312a83aa5cc53cad0c69db",
+    "bytes": 15551
+  },
+  "eval_coco.py": {
+    "sha256": "9ae85df30841547340b6ac939e3091f4f8f9666bcebd52f3630bfe569983826f",
+    "bytes": 21456
+  },
+  "align_open_words_to_lvis.py": {
+    "sha256": "1407addbff5795f6865dfa099b826bb360446ba2fce8d96234506874c1fe9239",
+    "bytes": 12790
+  },
+  "eval_lvis.py": {
+    "sha256": "2627bbf1fd419c3a0ab3ac361071ee525de8cf3378df8ae56a9a20ef1bff81fb",
+    "bytes": 24198
+  }
+}

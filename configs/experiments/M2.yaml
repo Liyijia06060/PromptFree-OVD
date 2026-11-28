@@ -1,0 +1,10 @@
+{
+  "extends": "C1.yaml",
+  "id": "M2",
+  "description": "Evaluation projection from existing C1 predictions",
+  "task": "mapping",
+  "evaluation": {
+    "map_mode": "M2"
+  },
+  "evidence": "M2 aliases C1 mapping; M0/M1 historical modes include aliases/fuzzy"
+}

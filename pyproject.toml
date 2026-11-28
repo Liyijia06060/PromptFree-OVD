@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptfree-ovd"
+version = "0.1.0"
+description = "Frozen proposal and lexical retrieval detection with hallucination-aware gating"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "PyYAML>=6", "Pillow>=10"]
+
+[project.optional-dependencies]
+inference = ["torch>=2.2", "torchvision>=0.17", "open_clip_torch>=2.24,<4", "opencv-python>=4.8", "faiss-cpu>=1.7.4", "tqdm>=4.65"]
+evaluation = ["pycocotools>=2.0.7", "lvis>=0.5.3"]
+dev = ["pytest>=8", "ruff>=0.9", "build>=1"]
+
+[project.scripts]
+promptfree-ovd = "promptfree_ovd.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/promptfree-ovd/configs" = ["configs/paths.example.yaml"]
+"share/promptfree-ovd/configs/experiments" = ["configs/experiments/*.yaml"]
+"share/promptfree-ovd/configs/datasets" = ["configs/datasets/*.yaml"]
+"share/promptfree-ovd/assets/lexicons/default" = ["assets/lexicons/default/vocab.txt", "assets/lexicons/default/T.npy", "assets/lexicons/default/index.faiss", "assets/lexicons/default/manifest.json", "assets/lexicons/default/README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["integration: requires external models or datasets"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]

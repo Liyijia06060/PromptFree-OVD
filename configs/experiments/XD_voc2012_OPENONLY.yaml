@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_voc2012_OPENONLY",
+  "description": "Historical default open-gate transfer / voc2012",
+  "dataset": "voc2012",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}

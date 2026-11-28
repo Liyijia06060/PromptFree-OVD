@@ -1,0 +1,13 @@
+{
+  "extends": "C1.yaml",
+  "id": "A11c",
+  "description": "{'score_mode': 'geo'}; score_mode affects gate score only",
+  "evidence": {
+    "kind": "default_alias_no_independent_history",
+    "paragraph": null
+  },
+  "alias_of": "C1",
+  "inference": {
+    "score_mode": "geo"
+  }
+}

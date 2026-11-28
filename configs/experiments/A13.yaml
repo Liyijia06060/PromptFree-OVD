@@ -1,0 +1,22 @@
+{
+  "extends": "C1.yaml",
+  "id": "A13",
+  "description": "Joint gate-threshold sweep",
+  "sweep": {
+    "coupled": [
+      {
+        "inference.gate_score_thr": 0.03,
+        "inference.gate_margin_thr": 0.03
+      },
+      {
+        "inference.gate_score_thr": 0.05,
+        "inference.gate_margin_thr": 0.05
+      },
+      {
+        "inference.gate_score_thr": 0.07,
+        "inference.gate_margin_thr": 0.07
+      }
+    ]
+  },
+  "evidence": "0.05 is C1; 0.03 and 0.07 have historical commands"
+}

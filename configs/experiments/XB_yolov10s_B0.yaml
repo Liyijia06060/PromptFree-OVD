@@ -1,0 +1,7 @@
+{
+  "extends": "B0.yaml",
+  "id": "XB_yolov10s_B0",
+  "description": "yolov10s proposal backbone / B0",
+  "backbone": "yolov10s",
+  "evidence": "yolov10n aliases base; other backbones have Word commands"
+}

@@ -1,0 +1,7 @@
+{
+  "extends": "C1.yaml",
+  "id": "XD_lvis_C1",
+  "description": "Fixed generic vocabulary LVIS / C1",
+  "dataset": "lvis",
+  "evidence": "C1 is newly registered; not an independently verified historical run"
+}

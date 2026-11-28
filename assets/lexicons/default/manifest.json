@@ -1,0 +1,13 @@
+{
+  "count": 2260,
+  "dimension": 768,
+  "dtype": "float32",
+  "max_norm_error": 1.7881393432617188e-07,
+  "files": {
+    "vocab.txt": "141273682533c78b224ba9a425caf4649dafea95d49167d044315c8da6b34c79",
+    "T.npy": "47658dc73b980d2e293a49f3152cede71abc9aa37872669b0cda28b1ad2eee0b",
+    "index.faiss": "5d82c96724fd5b53c2b88f0f6caab1d1dad05f17c8eba1584f392ed7ab52b97b"
+  },
+  "index_checked": true,
+  "index_type": "IndexFlatIP"
+}

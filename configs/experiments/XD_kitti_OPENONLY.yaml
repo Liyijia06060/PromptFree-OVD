@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_kitti_OPENONLY",
+  "description": "Historical default open-gate transfer / kitti",
+  "dataset": "kitti",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}

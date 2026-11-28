@@ -1,0 +1,15 @@
+{
+  "count": 1203,
+  "dimension": 768,
+  "dtype": "float32",
+  "max_norm_error": 1.1920928955078125e-07,
+  "files": {
+    "vocab.txt": "7b3357e8b5058608f98337f5e1374649ce435e53a5aa41f06b7459a048e37f18",
+    "T.npy": "a612761e10d7f6b3014b1fc15f6db2eead104a00d3bc9e6a814bce1ead0d8ee0",
+    "index.faiss": "7fe99dde89bfc6d4665447ab98d7e082758366d40792845b1f8ab4e32adefb2f",
+    "lexicon_to_lvis_cat.npy": "0ffaaee47d7df0a65d96a94b52fa6987b95ea329419200a725e605c602e5140d",
+    "lexicon_to_lvis_sim.npy": "aaf9b3408245ad4cc3cb3949947a78cedb7864d6f30129bcd176dd9eb2e4be37"
+  },
+  "index_checked": true,
+  "index_type": "IndexFlatIP"
+}

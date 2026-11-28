@@ -1,0 +1,12 @@
+{
+  "extends": "C1.yaml",
+  "id": "A11b",
+  "description": "{'score_mode': 'obj'}; score_mode affects gate score only",
+  "evidence": {
+    "kind": "historical_command",
+    "paragraph": 993
+  },
+  "inference": {
+    "score_mode": "obj"
+  }
+}

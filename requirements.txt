@@ -1,0 +1,2 @@
+# Base installation. Extras: pip install -e ".[inference,evaluation,dev]"
+-e .

@@ -1,0 +1,15 @@
+{
+  "extends": "B0.yaml",
+  "id": "M3",
+  "description": "COCO80-restricted inference (not mapping-only)",
+  "lexicon": "coco80",
+  "evaluation": {
+    "map_mode": "M0"
+  },
+  "evidence": "Historical command paragraph 488",
+  "inference": {
+    "faiss_topk": 80,
+    "topk_min": 80,
+    "topk_max": 80
+  }
+}

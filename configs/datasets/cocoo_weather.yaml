@@ -1,0 +1,5 @@
+{
+  "name": "cocoo_weather",
+  "evaluator": "coco",
+  "description": "COCO-O domain weather"
+}

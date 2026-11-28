@@ -1,0 +1,7 @@
+{
+  "extends": "B0.yaml",
+  "id": "C0",
+  "description": "Closed-set YOLO; bypasses CLIP, retrieval, and semantic mapping",
+  "task": "closed",
+  "evidence": "Historical inline Python command; source details in inventory"
+}

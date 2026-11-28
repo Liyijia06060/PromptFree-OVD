@@ -1,0 +1,42 @@
+{
+  "extends": "_base.yaml",
+  "id": "B2",
+  "description": "Margin80 gate with synonym prototypes",
+  "evidence": {
+    "kind": "historical_command",
+    "paragraph": 198
+  },
+  "inference": {
+    "clip_arch": "ViT-L-14-336",
+    "clip_ckpt": "openai",
+    "t": 0.02,
+    "score_thr": 0.001,
+    "nms_iou": 0.7,
+    "max_boxes": 300,
+    "obj_thr": 0.01,
+    "out_score_thr": 0.0015,
+    "faiss_enable": 1,
+    "faiss_topk": 1024,
+    "auto_topk": 1,
+    "topk_min": 300,
+    "topk_max": 300,
+    "ram_enable": 0,
+    "coco80_syn": 1,
+    "gate_enable": 1,
+    "gate_mode": "margin80",
+    "gate_score_thr": 0.05,
+    "gate_margin_thr": 0.05,
+    "delta_m": 0.02,
+    "sem_tau": 0.76,
+    "yolo_cls_weight": 0.0,
+    "gsize_enable": 0,
+    "roi_sharpen": 0,
+    "tiny_area_ratio": 0.0,
+    "post_nms": 1,
+    "post_nms_iou": 0.6,
+    "neg_enable": 1,
+    "neg_delta": 0.12,
+    "topdets": 100,
+    "pbar": 1
+  }
+}

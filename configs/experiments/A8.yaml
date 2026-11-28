@@ -1,0 +1,12 @@
+{
+  "extends": "C1.yaml",
+  "id": "A8",
+  "description": "{'t': 0.01}; score_mode affects gate score only",
+  "evidence": {
+    "kind": "historical_command",
+    "paragraph": 915
+  },
+  "inference": {
+    "t": 0.01
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "kitti",
+  "evaluator": "coco",
+  "description": "KITTI training converted to COCO80; not official KITTI difficulty AP"
+}

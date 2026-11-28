@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_lvis_OPENONLY",
+  "description": "Historical default open-gate transfer / lvis",
+  "dataset": "lvis",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}

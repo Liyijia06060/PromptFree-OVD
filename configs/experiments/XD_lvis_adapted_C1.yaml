@@ -1,0 +1,8 @@
+{
+  "extends": "C1.yaml",
+  "id": "XD_lvis_adapted_C1",
+  "description": "LVIS-specific vocabulary adaptation; not strict fixed-lexicon transfer",
+  "dataset": "lvis",
+  "lexicon": "lvis",
+  "evidence": "Resource exists; no matched historical inference command"
+}

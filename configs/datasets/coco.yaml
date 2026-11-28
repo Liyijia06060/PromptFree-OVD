@@ -1,0 +1,5 @@
+{
+  "name": "coco",
+  "evaluator": "coco",
+  "description": "COCO val2017"
+}

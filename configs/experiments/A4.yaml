@@ -1,0 +1,12 @@
+{
+  "extends": "C1.yaml",
+  "id": "A4",
+  "description": "{'gate_mode': 'open'}; score_mode affects gate score only",
+  "evidence": {
+    "kind": "historical_command",
+    "paragraph": 811
+  },
+  "inference": {
+    "gate_mode": "open"
+  }
+}

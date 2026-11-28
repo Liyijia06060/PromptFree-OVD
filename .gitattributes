@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.yaml text eol=lf
+legacy/*.py -text whitespace=cr-at-eol
+assets/lexicons/default/T.npy binary
+assets/lexicons/default/index.faiss binary
+assets/lexicons/default/vocab.txt -text

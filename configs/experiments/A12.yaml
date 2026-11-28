@@ -1,0 +1,15 @@
+{
+  "extends": "C1.yaml",
+  "id": "A12",
+  "description": "Output-cap risk/coverage sweep",
+  "sweep": {
+    "inference.topdets": [
+      10,
+      20,
+      50,
+      100,
+      200
+    ]
+  },
+  "evidence": "100 is C1; other four values have historical commands"
+}

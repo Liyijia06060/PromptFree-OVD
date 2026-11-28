@@ -1,0 +1,5 @@
+{
+  "name": "lvis",
+  "evaluator": "lvis",
+  "description": "LVIS v1.0 official bbox protocol"
+}

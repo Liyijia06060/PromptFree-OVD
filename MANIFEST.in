@@ -1,0 +1,16 @@
+include README.md README_zh-CN.md LICENSE_STATUS.md
+recursive-include configs *.yaml
+recursive-include docs *.md *.json
+recursive-include legacy *.py *.json
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include assets *.md manifest.json
+include requirements.txt .gitignore .gitattributes
+exclude configs/paths.local.yaml
+exclude scripts/*_local.py
+prune outputs
+include weights/README.md
+recursive-include .github *.yml
+prune .venv
+prune .venv-wheel
+include assets/lexicons/default/vocab.txt assets/lexicons/default/T.npy assets/lexicons/default/index.faiss

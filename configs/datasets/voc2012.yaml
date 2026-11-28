@@ -1,0 +1,5 @@
+{
+  "name": "voc2012",
+  "evaluator": "coco",
+  "description": "VOC 2012 trainval converted to COCO80; not official VOC AP"
+}

@@ -1,0 +1,7 @@
+{
+  "extends": "_base.yaml",
+  "id": "XD_cocoo_painting_OPENONLY",
+  "description": "Historical default open-gate transfer / cocoo_painting",
+  "dataset": "cocoo_painting",
+  "evidence": "Word cross-dataset commands; LVIS uses corrected official evaluator"
+}
